@@ -14,6 +14,8 @@ Portfolio Data Engineering & Applied AI — pipelines ETL, développement LLM/RA
 
 ## Projets associés
 
+**[rag-laposte-qa](https://github.com/Lydia-meftah/rag-laposte-qa)** — RAG de questions-réponses sur documents publics (La Poste) : FAISS, réponses sourcées, bascule modèle local / Azure OpenAI, IaC + CI/CD. [Démo en ligne](https://huggingface.co/spaces/lylyze/rag-laposte-qa).
+
 **[project-etl-meftah-lydia-dsti](https://github.com/Lydia-meftah/project-etl-meftah-lydia-dsti)** — Pipeline ETL production-style : raw CSV vers star schema (Kimball) avec tests qualité.
 
 **[LONG-summary-doc](https://github.com/Lydia-meftah/LONG-summary-doc)** — Résumé de documents longs via LLM, méthode map-reduce.
