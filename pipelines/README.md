@@ -1,6 +1,6 @@
 # Pipelines ETL
 
-Cette section regroupe des exemples de pipelines d'ingestion et de transformation de donnees, orchestres avec Airflow et charges dans BigQuery.
+Notes sur la facon d'organiser un pipeline Airflow vers BigQuery.
 
 ## Architecture type
 Les donnees sources (API, fichiers, bases applicatives) sont extraites par des taches planifiees, deposees brutes dans une zone de staging sur BigQuery, puis transformees en tables propres et modelisees pour l'analyse. Chaque etape est idempotente : relancer une execution ne duplique pas les donnees.
@@ -13,6 +13,3 @@ Les transformations sont ecrites en SQL versionne, organisees en couches : brut,
 
 ## Controle qualite
 Avant publication, des controles verifient la fraicheur des donnees, l'absence de doublons sur les cles, et la coherence des volumes par rapport a l'historique. Un controle qui echoue bloque la publication plutot que de diffuser des donnees fausses.
-
-## Contenu a venir
-Un exemple de DAG Airflow commente et un jeu de requetes BigQuery sont ajoutes dans les documents suivants.

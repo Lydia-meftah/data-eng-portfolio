@@ -1,6 +1,6 @@
-# Mini-demo RAG
+# Notes sur le RAG
 
-Un exemple de pipeline de RAG (Retrieval Augmented Generation) pour interroger une base documentaire en langage naturel, compatible avec les API OpenAI, Anthropic et Mistral.
+Les grandes etapes d'un RAG. Pour du code qui tourne, voir [rag-laposte-qa](https://github.com/Lydia-meftah/rag-laposte-qa).
 
 ## Principe
 Les documents sources sont decoupes en passages, convertis en vecteurs par un modele d'embedding, et stockes dans un index. A chaque question, on recupere les passages les plus proches de la question, puis on les fournit en contexte a un LLM qui redige une reponse citant ses sources.

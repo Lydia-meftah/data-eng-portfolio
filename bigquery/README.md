@@ -1,6 +1,6 @@
 # Requetes BigQuery
 
-Exemples de requetes et de bonnes pratiques BigQuery utilisees dans la couche de transformation.
+Notes sur BigQuery : modelisation, couts, deduplication et controles.
 
 ## Modelisation en couches
 Les donnees brutes atterrissent dans un dataset de staging. Des vues et des tables materialisees construisent ensuite une couche intermediaire nettoyee, puis une couche metier prete pour les tableaux de bord. Chaque couche a son propre dataset pour clarifier les droits d'acces et les couts.
@@ -13,6 +13,3 @@ Un motif recurrent : garder la derniere version de chaque enregistrement. On num
 
 ## Controles integres
 Des requetes de controle tournent apres chaque chargement : compter les cles en double, mesurer l'ecart de volume avec la veille, et verifier que les dates ne depassent pas aujourd'hui. Leur resultat alimente le controle qualite du pipeline.
-
-## A venir
-Un fichier de requetes commentees, pretes a adapter, est ajoute a ce dossier.
